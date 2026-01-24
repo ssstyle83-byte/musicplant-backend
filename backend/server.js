@@ -290,7 +290,7 @@ bot.on("message", async (msg) => {
 
     let message = `ℹ️ *내 정보*\n\n`;
     message += `업체명: ${company.name}\n`;
-    message += `등급: ${company.grade}\n\n`;
+    
     message += `총 주문 횟수: ${totalOrders}건\n`;
     message += `총 주문 금액: ${totalAmount.toLocaleString()}원\n`;
 
